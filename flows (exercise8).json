@@ -1,0 +1,55 @@
+[
+    {
+        "id": "542eefddd2981963",
+        "type": "mqtt in",
+        "z": "c9f5346e1434dcea",
+        "name": "",
+        "topic": "campus/zone1/environment",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "8658a7ee2bf79e17",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 240,
+        "y": 220,
+        "wires": [
+            [
+                "b6d0156dd3c5c2f1",
+                "94a90ea6eacedf6b"
+            ]
+        ]
+    },
+    {
+        "id": "8658a7ee2bf79e17",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "host.docker.internal",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    }
+]
